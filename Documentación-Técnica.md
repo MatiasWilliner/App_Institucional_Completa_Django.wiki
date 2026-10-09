@@ -26,7 +26,7 @@ A continuación, se muestra el modelo de datos de la aplicación, en el que se p
  <img width="698" height="517" alt="modelo de datos especifico" src="https://github.com/user-attachments/assets/17dd3151-90bc-48ee-956a-69a9d55a4ef9" />
 </p>
 
-- Tablas de Dajngo
+- Tablas de Django
 
 <p align="center">
  <img width="854" height="750" alt="modelo de datos generico" src="https://github.com/user-attachments/assets/e65af0a7-55ee-4882-be7a-db4378131cf1" />
