@@ -18,16 +18,8 @@ A continuación, se presenta el diagrama de casos de uso, en el que se detallan 
 
 ## Modelo de datos
 
-A continuación, se muestra el modelo de datos de la aplicación, en el que se presentan tanto las tablas propias de Django como las tablas correspondientes a las aplicaciones desarrolladas para el proyecto.
-
-- Tablas propias del proyecto
+A continuación, se presenta el modelo de datos del proyecto, que incluye exclusivamente las tablas correspondientes a los modelos propios y excluye las tablas generadas por Django.
 
 <p align="center">
  <img width="698" height="517" alt="modelo de datos especifico" src="https://github.com/user-attachments/assets/17dd3151-90bc-48ee-956a-69a9d55a4ef9" />
-</p>
-
-- Tablas de Django
-
-<p align="center">
- <img width="854" height="750" alt="modelo de datos generico" src="https://github.com/user-attachments/assets/e65af0a7-55ee-4882-be7a-db4378131cf1" />
 </p>
