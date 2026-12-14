@@ -20,6 +20,7 @@ El proyecto también incorpora una suite de pruebas destinada a comprobar el cor
 - Bootstrap
 - HTML
 - Javascript
+- AJAX
 - FullCallendar
 - DataTables
 
