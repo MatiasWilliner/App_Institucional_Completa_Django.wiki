@@ -8,6 +8,10 @@ Cada aplicación agrupa las funcionalidades correspondientes a su tipo de usuari
 
 Esta organización permite mantener diferenciadas las funcionalidades públicas y administrativas, facilitando el mantenimiento y la evolución del sistema. Además, busca establecer una base modular que facilite una posible separación entre backend y frontend en el futuro, permitiendo evolucionar hacia una arquitectura en la que ambos componentes puedan desarrollarse y mantenerse de manera independiente.
 
+<p align=center>
+  <img width="750" height="500" alt="Arquitectura modular de Django" src="https://github.com/user-attachments/assets/4bfdfe1f-d1a5-48d2-ba48-7a3570b1b2d8" />
+</p>
+
 ## Organización del proyecto
 
 El proyecto se encuentra organizado en directorios que permiten separar las aplicaciones, los archivos de configuración y los recursos utilizados por la aplicación. La estructura general se puede dividir en las siguientes partes:
@@ -17,6 +21,10 @@ El proyecto se encuentra organizado en directorios que permiten separar las apli
 - Media: directorio destinado al almacenamiento de archivos multimedia cargados desde el sistema, como imágenes.
 - Templates: contiene las plantillas generales utilizadas por el proyecto, incluyendo el archivo robots.txt.
 - Archivos de configuración y gestión: incluye archivos como manage.py, requirements.txt, pytest.ini y .gitignore, utilizados para la administración del proyecto, la gestión de dependencias, la configuración de pruebas y el control de versiones.
+
+<p align=center>
+  <img width="280" height="273" alt="Organización del proyecto" src="https://github.com/user-attachments/assets/0f3070ce-8182-44fd-9269-e98cd3def319" />
+</p>
 
 ## Aplicaciones Django
 
